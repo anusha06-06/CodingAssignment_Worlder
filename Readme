@@ -1,0 +1,12 @@
+# Realtime SDK
+
+A lightweight Go SDK for real-time chat messaging with a mock backend server.
+
+## Features
+
+- **Real-time messaging**: Send and receive messages across channels
+- **Event subscription**: Subscribe to channels and handle incoming messages asynchronously
+- **Mock server**: Built-in mock backend for testing without external dependencies
+- **Thread-safe**: Concurrent message handling with proper synchronization
+
+## Usage
